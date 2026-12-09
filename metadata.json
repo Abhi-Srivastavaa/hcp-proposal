@@ -1,0 +1,6 @@
+{
+  "name": "Zapack Cardiology HCP Proposal",
+  "description": "Meta video and lead-generation marketing proposal for cardiology prescription brands and HCP engagement by Zapack.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
