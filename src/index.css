@@ -55,6 +55,7 @@
 
 @media print {
   header,
+  aside,
   .no-print {
     display: none !important;
   }
