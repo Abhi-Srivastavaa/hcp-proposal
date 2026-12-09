@@ -125,16 +125,16 @@ export function FunnelAndInvestmentSection() {
           One monthly figure, no surprises
         </h3>
 
-        <div className="mt-6 grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
-          <div className="lg:col-span-5 bg-[#E10615] rounded-xl p-6 flex flex-col justify-center">
+        <div className="mt-6 space-y-4">
+          <div className="bg-[#E10615] rounded-xl p-6 md:p-7">
             <p className="text-xs font-semibold text-white/90">Total Per Month</p>
-            <p className="mt-1.5 font-editorial text-3xl xl:text-4xl font-semibold text-white tabular-nums whitespace-nowrap">
+            <p className="mt-1.5 font-editorial text-[clamp(1.65rem,3.2vw,2.6rem)] leading-tight font-semibold text-white tabular-nums">
               {formatINRRange(baseline.totalMin, baseline.totalMax)}
             </p>
             <p className="mt-2 text-sm text-white/90">Ad budget plus agency fees</p>
           </div>
 
-          <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div className="bg-[#141418] border border-white/10 rounded-xl p-5">
               <p className="text-xs font-semibold text-[#FF4D58]">Ad Budget (Paid to Meta)</p>
               <p className="mt-1.5 font-editorial text-2xl font-semibold text-white tabular-nums">
